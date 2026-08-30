@@ -35,7 +35,7 @@ A simplified Survey Campaign Builder built with React.js and Tailwind CSS that a
 
 ## 📁 Folder Structure
 
-\`\`\`
+```text
 survey-campaign-builder/
 ├── public/
 ├── src/
@@ -63,8 +63,7 @@ survey-campaign-builder/
 ├── package.json
 ├── vite.config.js
 └── README.md
-\`\`\`
-
+```
 
 ## 🚀 Setup Instructions
 
