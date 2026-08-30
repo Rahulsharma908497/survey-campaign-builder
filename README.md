@@ -34,33 +34,36 @@ A simplified Survey Campaign Builder built with React.js and Tailwind CSS that a
 - Reflects all Content and Styling changes instantly
 
 ## 📁 Folder Structure
+
+\`\`\`
 survey-campaign-builder/
 ├── public/
 ├── src/
-│ ├── components/
-│ │ ├── ContentPanel/
-│ │ │ ├── IntroSection.jsx # Number of survey pages control
-│ │ │ ├── QuestionEditor.jsx # Per-question editor (title, options, logic)
-│ │ │ └── ThankYouSection.jsx # Thank You page content config
-│ │ ├── StylingPanel/
-│ │ │ ├── AppearanceStyles.jsx # Background, corner radius, backdrop
-│ │ │ ├── QuestionTextStyles.jsx # Title & subtitle text styling
-│ │ │ ├── OptionStyles.jsx # Option list, selected/unselected, comment styling
-│ │ │ ├── ButtonStyles.jsx # CTA & Cross button styling
-│ │ │ └── ThankYouStyles.jsx # Thank You page styling
-│ │ ├── Preview/
-│ │ │ └── MobilePreview.jsx # Live mobile preview renderer
-│ │ └── ui/
-│ │ ├── ColorInput.jsx # Reusable color picker
-│ │ ├── ToggleSwitch.jsx # Reusable toggle switch
-│ │ ├── NumberStepper.jsx # Reusable number input
-│ │ └── SegmentedControl.jsx # Reusable alignment/option selector
-│ ├── App.jsx # Main app state & layout
-│ ├── main.jsx # React entry point
-│ └── index.css # Tailwind import
+│   ├── components/
+│   │   ├── ContentPanel/
+│   │   │   ├── IntroSection.jsx
+│   │   │   ├── QuestionEditor.jsx
+│   │   │   └── ThankYouSection.jsx
+│   │   ├── StylingPanel/
+│   │   │   ├── AppearanceStyles.jsx
+│   │   │   ├── QuestionTextStyles.jsx
+│   │   │   ├── OptionStyles.jsx
+│   │   │   ├── ButtonStyles.jsx
+│   │   │   └── ThankYouStyles.jsx
+│   │   ├── Preview/
+│   │   │   └── MobilePreview.jsx
+│   │   └── ui/
+│   │       ├── ColorInput.jsx
+│   │       ├── ToggleSwitch.jsx
+│   │       ├── NumberStepper.jsx
+│   │       └── SegmentedControl.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
 ├── package.json
 ├── vite.config.js
 └── README.md
+\`\`\`
 
 
 ## 🚀 Setup Instructions
